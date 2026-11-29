@@ -1,0 +1,16 @@
+name: ci-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - flake8
+  - pytest
+  # Add your conda packages below, e.g.:
+  # - numpy
+  # - pandas
+  # - scikit-learn
+  # - pip:
+  #     - -e .
+  #     - some-pypi-only-package
